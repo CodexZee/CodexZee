@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Hi, I'm Rao Zeeshan Ul Haq
 
-<!--
-**CodexZee/CodexZee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 C++ Developer in Progress | Learning DSA | Building, Learning & Improving
 
-Here are some ideas to get you started:
+I'm currently focused on strengthening my **C++ fundamentals** and moving towards **Data Structures & Algorithms**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe in learning by building, practicing, making mistakes, and improving every day. 🚀
+
+## 🧠 Currently Learning
+
+* C++
+* Object-Oriented Programming
+* STL
+* Data Structures & Algorithms
+* Problem Solving
+
+## 🛠️ Tech Stack
+
+* C++
+* Git
+* GitHub
+* VS Code
+
+## 📈 My Journey
+
+```text
+C++ Fundamentals
+       ↓
+      OOP
+       ↓
+      STL
+       ↓
+Data Structures
+       ↓
+   Algorithms
+       ↓
+Problem Solving
+       ↓
+Building Real Projects 🚀
+```
+
+## 🎯 Goal
+
+To become a strong **C++ developer and problem solver**, build meaningful projects, and grow into a professional software developer.
+
+## 📫 Connect With Me
+
+* GitHub: [@Codexzee](https://github.com/Codexzee)
+
+---
+
+⭐ **Building, Learning & Improving — one line of code at a time.**
